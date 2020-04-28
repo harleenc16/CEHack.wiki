@@ -1,1 +1,2 @@
-Welcome to the CEHack wiki!
+
+/Users/harleenchaudhary/Downloads/CEHack/CEHack.wiki/pic1.png
